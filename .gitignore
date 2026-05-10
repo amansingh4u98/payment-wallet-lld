@@ -1,0 +1,11 @@
+# Java build output
+out/
+*.class
+
+# IntelliJ IDEA local metadata
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
